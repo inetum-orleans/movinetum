@@ -29,6 +29,11 @@ export default defineConfig({
   define: { 'process.env': {} },
   optimizeDeps: {
     entries: ['./src/views/*.vue'],
+    // Évite que les overlays (menus, tooltips...) soient dupliqués par le pré-bundling de Vite en dev
+    include: [
+      'vuetify/components/VOverlay',
+      'vuetify/components/VMenu',
+    ],
   },
   resolve: {
     alias: {

@@ -1,3 +1,16 @@
 @use 'vuetify' with (
   $body-font-family: 'Lato'
 );
+
+// Vuetify 4 ne réinitialise plus les marges de tous les éléments :
+// on rétablit la remise à zéro pour les éléments utilisés dans l'application.
+@layer vuetify-core.reset {
+  ul, ol, figure, details, summary {
+    padding: 0;
+    margin: 0;
+  }
+
+  h1, h2, h3, h4, h5, h6, p {
+    margin: 0;
+  }
+}

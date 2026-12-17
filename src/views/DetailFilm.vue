@@ -173,6 +173,7 @@ const proprietesIconeAVoir = computed(() => {
       color: 'black'
     }
   }
+  return null
 })
 
 
@@ -195,12 +196,12 @@ const proprietesIconeAVoir = computed(() => {
         <v-row class="my-16">
           <v-col cols="11" md="10" lg="8">
             <div class="d-flex flex-column fill-height justify-center text-white">
-              <h1 class="text-h4 font-weight-bold">{{ film?.title }}</h1>
+              <h1 class="text-headline-large font-weight-bold">{{ film?.title }}</h1>
               <p class="mb-2 my-2 d-flex align-center">
                 <span class="ma-2 ml-0">{{ dateSortieFilm }} (FR)</span>
-                <span class="text-h5">•</span>
+                <span class="text-headline-small">•</span>
                 <span class="ma-2">{{film.genres.map(genre => genre.name).join(', ')}}</span>
-                <span class="text-h5">•</span>
+                <span class="text-headline-small">•</span>
                 <span class="ma-2">{{ dureeHeureMinutes }}</span>
               </p>
               <div class="d-flex align-center justify-lg-space-between mb-4">
@@ -224,7 +225,7 @@ const proprietesIconeAVoir = computed(() => {
                   </v-btn>
                 </div>
               </div>
-              <p class="text-xl-h5 font-weight-bold mb-2">Synopsis</p>
+              <p class="text-xl-headline-small font-weight-bold mb-2">Synopsis</p>
               <p class="subheading">
                 {{ film?.overview }}
               </p>
@@ -309,6 +310,6 @@ const proprietesIconeAVoir = computed(() => {
 
 .v-parallax:deep(.v-responsive__content) {
   background: rgb(17, 17, 17);
-  background: linear-gradient(95deg, rgba(var(--v-theme-background), 0.9) 30vw, rgba(255, 255, 255, 0) 100%);
+  background: linear-gradient(95deg, color-mix(in srgb, rgb(var(--v-theme-background)) 90%, transparent) 30vw, rgba(255, 255, 255, 0) 100%);
 }
 </style>
