@@ -138,10 +138,10 @@ function basculerAVoir() {
             </v-btn>
         </div>
         <div class="mt-3 pa-2">
-            <p class="text-caption text-primary text-truncate">
+            <p class="text-body-small text-primary text-truncate">
                 {{ anneeSortieFilm }} / {{ genresFilm }}
             </p>
-            <p class="text-subtitle-1 font-weight-bold">
+            <p class="text-body-large font-weight-bold">
                 {{ film.title }}
             </p>
         </div>

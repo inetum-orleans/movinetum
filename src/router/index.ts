@@ -62,7 +62,7 @@ const routes: RouteRecordRaw[] = [
 // Sauce interne pour créer le router, c'est à dire le composant qui va pouvoir afficher les différents composants en fonction de l'url.
 // On lui donne les routes déclarées plus haut.
 const router = createRouter({
-  history: createWebHistory(process.env.BASE_URL),
+  history: createWebHistory(import.meta.env.BASE_URL),
   routes,
 })
 
