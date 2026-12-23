@@ -26,7 +26,7 @@ function connecter() {
             required
             type="password"
             />
-        <div class="text-caption">Pas encore de compte ? <router-link :to="{ name: 'Inscription' }">S'inscrire</router-link></div>
+        <div class="text-body-small">Pas encore de compte ? <router-link :to="{ name: 'Inscription' }">S'inscrire</router-link></div>
         <v-btn type="submit" color="primary">Se connecter</v-btn>
     </v-form>
 </template>

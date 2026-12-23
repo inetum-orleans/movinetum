@@ -40,7 +40,9 @@ registerPlugins(app)
 // Initialisation de l'API TMDB
 // import.meta.env permet d'avoir accès à toutes les variables d'environnement préfixées par VITE_
 // déclarées dans le fichier ".env".
-const tmdb = new TMDB(import.meta.env.VITE_TMDB_ACCESS_TOKEN);
+// On fournit un "fetch" lié à "window" : tmdb-ts l'appelle comme une méthode de son propre objet,
+// ce que le navigateur refuse ("Illegal invocation").
+const tmdb = new TMDB(import.meta.env.VITE_TMDB_ACCESS_TOKEN, { fetch: window.fetch.bind(window) });
 app.provide(symboleTmdb, tmdb)// Rend disponible l'API TMDB dans toute l'application.
 
 // Montre l'application vue dans la balise HTML qui a l'id "app".

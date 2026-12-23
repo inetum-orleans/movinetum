@@ -1,15 +1,15 @@
 <script setup lang="ts">
-import { ref, ComponentPublicInstance } from 'vue'
+import { ref } from 'vue'
 import { useUtilisateursStore, Utilisateur } from '@/store/utilisateurs'
-import { SubmitEventPromise } from 'vuetify/lib/framework'
+import type { SubmitEventPromise } from 'vuetify'
 import { useRouter } from 'vue-router'
-import { VForm } from 'vuetify/lib/components/index'
+import type { VForm } from 'vuetify/components'
 
 // La page d'inscription
 
 const routeur = useRouter()
 const storeUtilisateur = useUtilisateursStore()
-const formulaire = ref<ComponentPublicInstance<VForm>>()
+const formulaire = ref<VForm>()
 
 function construireUtilisateurParDefaut() {
     return {
